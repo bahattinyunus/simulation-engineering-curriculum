@@ -1,5 +1,8 @@
 # 🌐 Simülasyon Mühendisliği Müfredatı (Simulation Engineering Curriculum)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <p align="center">
   <img src="./banner.png" alt="Simulation Engineering Banner" width="100%">
 </p>
